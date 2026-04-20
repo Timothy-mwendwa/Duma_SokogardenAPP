@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Duma_SokogardenAPP</string>
+    <string name="about">
+        Welcome to our ecommerce app , a simple and user-friendly platform designed to make online shopping easy and accessible to everyone.
+        Users can easily sign up to create an account, securely sign in and browse a wide range of products with detailed description and images
+        Our seamless checkout process allows customers to pay conveniently through m-pesa.
+    </string>
+
+</resources>
